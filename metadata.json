@@ -1,0 +1,6 @@
+{
+  "name": "Digital Notice Board",
+  "description": "A clean, mobile-first college notice board powered by Google Sheets and Google Drive with dark mode, instant search, filters, offline caching, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
